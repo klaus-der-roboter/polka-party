@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎺 Polka Party! 🎺</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            color: #fff;
+        }
+        
+        main {
+            text-align: center;
+            max-width: 600px;
+            padding: 2rem;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: bounce 1s infinite;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .description {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        .polka-box {
+            background: rgba(255,255,255,0.15);
+            border-radius: 15px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255,255,255,0.3);
+            margin: 1rem 0;
+        }
+        
+        button {
+            background: #ff6b6b;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 0.5rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        button:hover {
+            transform: scale(1.05);
+            background: #ff5252;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        
+        button:active {
+            transform: scale(0.95);
+        }
+        
+        .dancers {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2rem 0;
+            font-size: 4rem;
+        }
+        
+        .dancer {
+            animation: dance 0.6s infinite;
+        }
+        
+        .dancer:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        
+        .dancer:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+        
+        .dancer:nth-child(4) {
+            animation-delay: 0.6s;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @keyframes dance {
+            0%, 100% { transform: rotate(0deg) translateY(0); }
+            25% { transform: rotate(-5deg) translateY(-5px); }
+            50% { transform: rotate(5deg) translateY(0); }
+            75% { transform: rotate(-5deg) translateY(-5px); }
+        }
+        
+        .info {
+            background: rgba(0,0,0,0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        audio {
+            width: 100%;
+            max-width: 400px;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>🎺 POLKA PARTY! 🎺</h1>
+        
+        <div class="polka-box">
+            <p class="description">Willkommen zur lustigsten Polka-Party im Netz!</p>
+            
+            <div class="dancers">
+                <div class="dancer">🕺</div>
+                <div class="dancer">💃</div>
+                <div class="dancer">🕺</div>
+                <div class="dancer">💃</div>
+            </div>
+            
+            <p style="margin: 1rem 0;">Hier ist deine echte Polka (endlich nicht mehr Boogie Woogie!):</p>
+            
+            <audio controls>
+                <source src="polka_real.wav" type="audio/wav">
+                Dein Browser unterstützt Audioelemente nicht.
+            </audio>
+            
+            <p style="margin-top: 1rem; font-size: 0.9rem;">
+                🎼 Violine · Klarinette · Cello · Tuba<br>
+                ⏱️ Schneller Polka-Rhythmus im 2/4-Takt
+            </p>
+        </div>
+        
+        <button onclick="location.reload()">🎉 NOCHMAL TANZEN!</button>
+        
+        <div class="info">
+            <p>Diese Website wurde mit Liebe von Klaus erstellt.</p>
+            <p>Made with ❤️ und vielen Tanzschritten</p>
+        </div>
+    </main>
+</body>
+</html>
